@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           styleClass="scene-root"
+           stylesheets="@styles.css">
+
+    <VBox styleClass="window-frame">
+
+        <!-- Húzható fejléc + ablak vezérlők -->
+        <HBox fx:id="header" styleClass="header"
+              onMousePressed="#onHeaderPressed"
+              onMouseDragged="#onHeaderDragged">
+            <Button text="← Vissza"
+                    onAction="#handleBack"
+                    styleClass="btn-back"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Kijelentkezés" onAction="#handleLogout" styleClass="btn-header"/>
+            <HBox styleClass="window-controls">
+                <Button text="—" onAction="#handleMinimize" styleClass="btn-window-min"/>
+                <Button text="✕" onAction="#handleClose"   styleClass="btn-window-close"/>
+            </HBox>
+        </HBox>
+
+        <!-- Üzenetek -->
+        <ScrollPane fx:id="scrollPane"
+                    fitToWidth="true"
+                    VBox.vgrow="ALWAYS"
+                    styleClass="messages-scroll">
+            <VBox fx:id="messagesBox" styleClass="messages-box"/>
+        </ScrollPane>
+
+        <!-- Input sáv -->
+        <VBox styleClass="input-bottom">
+            <Label fx:id="statusLabel" styleClass="status-label"/>
+            <HBox styleClass="input-row">
+                <TextField fx:id="inputField"
+                           promptText="Írj üzenetet..."
+                           styleClass="input-field"
+                           HBox.hgrow="ALWAYS"
+                           onAction="#handleSend"/>
+                <Button fx:id="sendButton"
+                        text="Küldés"
+                        onAction="#handleSend"
+                        styleClass="btn-primary"
+                        defaultButton="true"/>
+            </HBox>
+        </VBox>
+
+    </VBox>
+</StackPane>

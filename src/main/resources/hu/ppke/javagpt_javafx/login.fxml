@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Átlátszó scene gyökér – helyet hagy az árnyéknak -->
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           styleClass="scene-root"
+           stylesheets="@styles.css">
+
+    <!-- Lekerekített ablak keret -->
+    <VBox styleClass="window-frame">
+
+        <!-- Húzható cím sáv az ablak vezérlőkkel -->
+        <HBox fx:id="titleBar" styleClass="login-titlebar"
+              onMousePressed="#onTitleBarPressed"
+              onMouseDragged="#onTitleBarDragged">
+            <Region HBox.hgrow="ALWAYS"/>
+            <HBox styleClass="window-controls-light">
+                <Button text="—" onAction="#handleMinimize" styleClass="btn-window-min"/>
+                <Button text="✕" onAction="#handleClose"   styleClass="btn-window-close"/>
+            </HBox>
+        </HBox>
+
+        <!-- Bejelentkezési tartalom -->
+        <VBox styleClass="login-content" VBox.vgrow="ALWAYS">
+
+            <Label text="JavaGPT"             styleClass="login-title"/>
+            <Label text="Üdvözlünk! Kérjük, jelentkezz be." styleClass="login-subtitle"/>
+
+            <TextField    fx:id="usernameField" promptText="Felhasználónév" styleClass="input-field-login"/>
+            <PasswordField fx:id="passwordField" promptText="Jelszó"         styleClass="input-field-login"/>
+
+            <Label fx:id="errorLabel" styleClass="error-label"/>
+
+            <HBox spacing="10" alignment="CENTER">
+                <Button fx:id="loginButton"
+                        text="Bejelentkezés"
+                        onAction="#handleLogin"
+                        styleClass="btn-primary"
+                        defaultButton="true"
+                        minWidth="130"/>
+                <Button fx:id="registerButton"
+                        text="Regisztráció"
+                        onAction="#handleRegister"
+                        styleClass="btn-secondary"
+                        minWidth="130"/>
+            </HBox>
+
+        </VBox>
+    </VBox>
+</StackPane>

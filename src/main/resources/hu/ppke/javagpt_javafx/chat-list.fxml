@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           styleClass="scene-root"
+           stylesheets="@styles.css">
+
+    <VBox styleClass="window-frame">
+
+        <!-- Húzható fejléc + ablak vezérlők -->
+        <HBox fx:id="header" styleClass="header"
+              onMousePressed="#onHeaderPressed"
+              onMouseDragged="#onHeaderDragged">
+            <Label text="JavaGPT" styleClass="header-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Kijelentkezés" onAction="#handleLogout" styleClass="btn-header"/>
+            <HBox styleClass="window-controls">
+                <Button text="—" onAction="#handleMinimize" styleClass="btn-window-min"/>
+                <Button text="✕" onAction="#handleClose"   styleClass="btn-window-close"/>
+            </HBox>
+        </HBox>
+
+        <!-- Tartalom -->
+        <VBox styleClass="content-area" VBox.vgrow="ALWAYS" spacing="12">
+
+            <Label fx:id="errorLabel" styleClass="error-label"/>
+
+            <HBox styleClass="new-chat-bar">
+                <TextField fx:id="titleField"
+                           promptText="Új chat neve..."
+                           styleClass="input-field"
+                           HBox.hgrow="ALWAYS"
+                           onAction="#handleCreateChat"/>
+                <Button text="+ Új chat"
+                        onAction="#handleCreateChat"
+                        styleClass="btn-primary"/>
+            </HBox>
+
+            <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" styleClass="scroll-pane">
+                <VBox fx:id="chatListBox" spacing="8"/>
+            </ScrollPane>
+
+        </VBox>
+    </VBox>
+</StackPane>
