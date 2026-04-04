@@ -2,47 +2,31 @@
    JavaGPT – Global Stylesheet
    ============================ */
 
-/* --- Fonts & root --- */
 .root {
     -fx-font-family: "Segoe UI", Arial, sans-serif;
     -fx-font-size: 13px;
-    -fx-background-color: transparent;
-}
-
-/* ============================
-   TRANSPARENT SCENE ROOT
-   padding = shadow bleed area
-   ============================ */
-.scene-root {
-    -fx-background-color: transparent;
-    -fx-padding: 16;
-}
-
-/* ============================
-   WINDOW FRAME (lekerekített ablak)
-   ============================ */
-.window-frame {
-    -fx-background-color: #ffffff;
-    -fx-background-radius: 14;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.32), 26, 0.05, 0, 6);
+    -fx-background-color: #f0f2f5;
 }
 
 /* ============================
    LOGIN SCREEN
    ============================ */
 
-.login-titlebar {
-    -fx-background-color: transparent;
-    -fx-padding: 8 10 4 10;
-    -fx-spacing: 6;
-    -fx-alignment: CENTER_RIGHT;
-    -fx-cursor: move;
-}
-
-.login-content {
+.login-root {
+    -fx-background-color: #f0f2f5;
     -fx-alignment: CENTER;
     -fx-spacing: 14;
-    -fx-padding: 10 48 36 48;
+    -fx-padding: 50;
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 40 48 40 48;
+    -fx-spacing: 14;
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 24, 0, 0, 4);
+    -fx-max-width: 380;
 }
 
 .login-title {
@@ -64,80 +48,17 @@
 
 .header {
     -fx-background-color: #1a1a2e;
-    -fx-background-radius: 14 14 0 0;
-    -fx-padding: 10 14 10 20;
-    -fx-spacing: 8;
+    -fx-padding: 12 20 12 20;
+    -fx-spacing: 10;
     -fx-alignment: CENTER_LEFT;
-    -fx-min-height: 48;
-    -fx-cursor: move;
+    -fx-min-height: 52;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
 }
 
 .header-title {
-    -fx-font-size: 17px;
+    -fx-font-size: 18px;
     -fx-font-weight: bold;
     -fx-text-fill: white;
-}
-
-/* ============================
-   CUSTOM WINDOW CONTROL BUTTONS
-   (macOS stílusú pöttyök)
-   ============================ */
-
-.btn-window-close {
-    -fx-background-color: #ff5f57;
-    -fx-text-fill: transparent;
-    -fx-background-radius: 50;
-    -fx-min-width: 13;
-    -fx-min-height: 13;
-    -fx-max-width: 13;
-    -fx-max-height: 13;
-    -fx-padding: 0;
-    -fx-border-color: rgba(0,0,0,0.12);
-    -fx-border-radius: 50;
-    -fx-border-width: 0.5;
-    -fx-cursor: hand;
-}
-
-.btn-window-close:hover {
-    -fx-background-color: #e0443d;
-    -fx-text-fill: rgba(100,0,0,0.7);
-    -fx-font-size: 9px;
-    -fx-font-weight: bold;
-}
-
-.btn-window-min {
-    -fx-background-color: #febc2e;
-    -fx-text-fill: transparent;
-    -fx-background-radius: 50;
-    -fx-min-width: 13;
-    -fx-min-height: 13;
-    -fx-max-width: 13;
-    -fx-max-height: 13;
-    -fx-padding: 0;
-    -fx-border-color: rgba(0,0,0,0.12);
-    -fx-border-radius: 50;
-    -fx-border-width: 0.5;
-    -fx-cursor: hand;
-}
-
-.btn-window-min:hover {
-    -fx-background-color: #e0a020;
-    -fx-text-fill: rgba(80,50,0,0.7);
-    -fx-font-size: 9px;
-    -fx-font-weight: bold;
-}
-
-/* Window controls container (header-ban) */
-.window-controls {
-    -fx-spacing: 6;
-    -fx-alignment: CENTER;
-    -fx-padding: 0 0 0 6;
-}
-
-/* Window controls container (login titlebar-ban) */
-.window-controls-light {
-    -fx-spacing: 6;
-    -fx-alignment: CENTER;
 }
 
 /* ============================
@@ -406,7 +327,6 @@
 
 .input-bottom {
     -fx-background-color: #f8f9fa;
-    -fx-background-radius: 0 0 14 14;
     -fx-border-color: #dee2e6;
     -fx-border-width: 1 0 0 0;
     -fx-padding: 4 12 10 12;

@@ -4,9 +4,7 @@ import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.geometry.Pos;
 import javafx.scene.control.*;
-import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.*;
-import javafx.stage.Stage;
 import protocol.Request;
 import protocol.Response;
 
@@ -16,51 +14,20 @@ import java.util.Map;
 
 /**
  * A chat-lista képernyő controllere.
+ * Listázza a felhasználó chatjeit, lehetővé teszi új chat létrehozását és törlését.
  */
 public class ChatListController {
 
-    @FXML private HBox header;
     @FXML private Label errorLabel;
     @FXML private TextField titleField;
     @FXML private VBox chatListBox;
 
     private HelloApplication app;
-    private double dragOffsetX;
-    private double dragOffsetY;
 
     public void init(HelloApplication app) {
         this.app = app;
         loadChats();
     }
-
-    // --- Ablak húzás ---
-
-    @FXML
-    private void onHeaderPressed(MouseEvent e) {
-        dragOffsetX = e.getSceneX();
-        dragOffsetY = e.getSceneY();
-    }
-
-    @FXML
-    private void onHeaderDragged(MouseEvent e) {
-        Stage stage = (Stage) header.getScene().getWindow();
-        stage.setX(e.getScreenX() - dragOffsetX);
-        stage.setY(e.getScreenY() - dragOffsetY);
-    }
-
-    // --- Ablak vezérlők ---
-
-    @FXML
-    private void handleMinimize() {
-        ((Stage) header.getScene().getWindow()).setIconified(true);
-    }
-
-    @FXML
-    private void handleClose() {
-        Platform.exit();
-    }
-
-    // --- Chat műveletek ---
 
     @FXML
     private void handleLogout() {
@@ -117,7 +84,7 @@ public class ChatListController {
         }
 
         for (Map<String, Object> chat : chats) {
-            String id = (String) chat.get("id");
+            String id   = (String) chat.get("id");
             String name = (String) chat.get("title");
             chatListBox.getChildren().add(buildChatRow(id, name));
         }

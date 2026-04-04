@@ -2,6 +2,8 @@ package hu.ppke.javagpt_javafx;
 
 import client.ServerConnection;
 import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import server.Server;
@@ -10,11 +12,13 @@ import java.io.IOException;
 
 /**
  * A JavaFX alkalmazás belépési pontja.
- * Kezeli a képernyőváltásokat és tartja a szerver kapcsolatot.
+ * FXML-alapú nézeteket tölt be és kezeli a képernyőváltásokat.
  */
 public class HelloApplication extends Application {
 
-    private static final int SERVER_PORT = 8081;
+    private static final int SERVER_PORT  = 8081;
+    private static final int WINDOW_WIDTH  = 700;
+    private static final int WINDOW_HEIGHT = 520;
 
     private Stage primaryStage;
     private ServerConnection connection;
@@ -23,7 +27,6 @@ public class HelloApplication extends Application {
     public void start(Stage stage) {
         this.primaryStage = stage;
 
-        // Szerver indítása háttérszálon
         Thread serverThread = new Thread(() -> {
             try {
                 new Server(SERVER_PORT).start();
@@ -34,10 +37,8 @@ public class HelloApplication extends Application {
         serverThread.setDaemon(true);
         serverThread.start();
 
-        // Várunk hogy a szerver elinduljon
         try { Thread.sleep(500); } catch (InterruptedException ignored) {}
 
-        // Kapcsolódás a szerverhez
         connection = new ServerConnection("localhost", SERVER_PORT);
         try {
             connection.connect();
@@ -46,22 +47,36 @@ public class HelloApplication extends Application {
         }
 
         stage.setTitle("JavaGPT");
-        stage.setMinWidth(700);
-        stage.setMinHeight(500);
+        stage.setMinWidth(WINDOW_WIDTH);
+        stage.setMinHeight(WINDOW_HEIGHT);
         showLogin();
         stage.show();
     }
 
     /** Bejelentkezési képernyő megjelenítése. */
     public void showLogin() {
-        LoginView view = new LoginView(this);
-        primaryStage.setScene(new Scene(view, 700, 500));
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("login.fxml"));
+            Parent root = loader.load();
+            LoginController controller = loader.getController();
+            controller.init(this);
+            primaryStage.setScene(new Scene(root, WINDOW_WIDTH, WINDOW_HEIGHT));
+        } catch (IOException e) {
+            throw new RuntimeException("Nem sikerült betölteni a login nézetet", e);
+        }
     }
 
     /** Chat lista képernyő megjelenítése. */
     public void showChatList() {
-        ChatListView view = new ChatListView(this);
-        primaryStage.setScene(new Scene(view, 700, 500));
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("chat-list.fxml"));
+            Parent root = loader.load();
+            ChatListController controller = loader.getController();
+            controller.init(this);
+            primaryStage.setScene(new Scene(root, WINDOW_WIDTH, WINDOW_HEIGHT));
+        } catch (IOException e) {
+            throw new RuntimeException("Nem sikerült betölteni a chat lista nézetet", e);
+        }
     }
 
     /**
@@ -70,8 +85,15 @@ public class HelloApplication extends Application {
      * @param chatId a megnyitandó chat UUID-ja
      */
     public void showChat(String chatId) {
-        ChatView view = new ChatView(this, chatId);
-        primaryStage.setScene(new Scene(view, 700, 500));
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("chat.fxml"));
+            Parent root = loader.load();
+            ChatController controller = loader.getController();
+            controller.init(this, chatId);
+            primaryStage.setScene(new Scene(root, WINDOW_WIDTH, WINDOW_HEIGHT));
+        } catch (IOException e) {
+            throw new RuntimeException("Nem sikerült betölteni a chat nézetet", e);
+        }
     }
 
     public ServerConnection getConnection() {

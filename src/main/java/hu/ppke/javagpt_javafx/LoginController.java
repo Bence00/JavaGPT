@@ -3,9 +3,6 @@ package hu.ppke.javagpt_javafx;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import javafx.scene.input.MouseEvent;
-import javafx.scene.layout.HBox;
-import javafx.stage.Stage;
 import protocol.Request;
 import protocol.Response;
 
@@ -16,7 +13,6 @@ import java.io.IOException;
  */
 public class LoginController {
 
-    @FXML private HBox titleBar;
     @FXML private TextField usernameField;
     @FXML private PasswordField passwordField;
     @FXML private Label errorLabel;
@@ -24,41 +20,10 @@ public class LoginController {
     @FXML private Button registerButton;
 
     private HelloApplication app;
-    private double dragOffsetX;
-    private double dragOffsetY;
 
     public void init(HelloApplication app) {
         this.app = app;
     }
-
-    // --- Ablak húzás ---
-
-    @FXML
-    private void onTitleBarPressed(MouseEvent e) {
-        dragOffsetX = e.getSceneX();
-        dragOffsetY = e.getSceneY();
-    }
-
-    @FXML
-    private void onTitleBarDragged(MouseEvent e) {
-        Stage stage = (Stage) titleBar.getScene().getWindow();
-        stage.setX(e.getScreenX() - dragOffsetX);
-        stage.setY(e.getScreenY() - dragOffsetY);
-    }
-
-    // --- Ablak vezérlők ---
-
-    @FXML
-    private void handleMinimize() {
-        ((Stage) titleBar.getScene().getWindow()).setIconified(true);
-    }
-
-    @FXML
-    private void handleClose() {
-        Platform.exit();
-    }
-
-    // --- Auth ---
 
     @FXML
     private void handleLogin() {

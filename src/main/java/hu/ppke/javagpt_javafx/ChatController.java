@@ -4,9 +4,7 @@ import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.geometry.Pos;
 import javafx.scene.control.*;
-import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.*;
-import javafx.stage.Stage;
 import protocol.Request;
 import protocol.Response;
 
@@ -16,10 +14,10 @@ import java.util.Map;
 
 /**
  * Egy chat session nézetének controllere.
+ * Megjeleníti az üzeneteket és lehetővé teszi új üzenet küldését.
  */
 public class ChatController {
 
-    @FXML private HBox header;
     @FXML private ScrollPane scrollPane;
     @FXML private VBox messagesBox;
     @FXML private TextField inputField;
@@ -28,8 +26,6 @@ public class ChatController {
 
     private HelloApplication app;
     private String chatId;
-    private double dragOffsetX;
-    private double dragOffsetY;
 
     public void init(HelloApplication app, String chatId) {
         this.app = app;
@@ -41,35 +37,6 @@ public class ChatController {
         loadMessages();
     }
 
-    // --- Ablak húzás ---
-
-    @FXML
-    private void onHeaderPressed(MouseEvent e) {
-        dragOffsetX = e.getSceneX();
-        dragOffsetY = e.getSceneY();
-    }
-
-    @FXML
-    private void onHeaderDragged(MouseEvent e) {
-        Stage stage = (Stage) header.getScene().getWindow();
-        stage.setX(e.getScreenX() - dragOffsetX);
-        stage.setY(e.getScreenY() - dragOffsetY);
-    }
-
-    // --- Ablak vezérlők ---
-
-    @FXML
-    private void handleMinimize() {
-        ((Stage) header.getScene().getWindow()).setIconified(true);
-    }
-
-    @FXML
-    private void handleClose() {
-        Platform.exit();
-    }
-
-    // --- Navigáció ---
-
     @FXML
     private void handleBack() {
         app.showChatList();
@@ -79,8 +46,6 @@ public class ChatController {
     private void handleLogout() {
         app.showLogin();
     }
-
-    // --- Üzenetküldés ---
 
     @FXML
     private void handleSend() {
