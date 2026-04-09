@@ -43,3 +43,4 @@ build/
 /javagpt_full_spec.md
 /users.json
 target/
+/.claude

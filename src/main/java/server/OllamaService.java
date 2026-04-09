@@ -18,7 +18,7 @@ import java.util.List;
  */
 public class OllamaService {
 
-    private static final String MODEL = "llama3.2:3b";
+    private static final String MODEL = "qwen2.5:7b-instruct";
     private static final String HOST = "http://localhost:11434";
 
     private final OllamaAPI api;
