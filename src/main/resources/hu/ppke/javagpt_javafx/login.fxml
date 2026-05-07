@@ -12,24 +12,25 @@
         <Label text="JavaGPT" styleClass="login-title"/>
         <Label text="Üdvözlünk! Kérjük, jelentkezz be." styleClass="login-subtitle"/>
 
-        <TextField    fx:id="usernameField" promptText="Felhasználónév" styleClass="input-field-login"/>
+        <TextField     fx:id="usernameField" promptText="Felhasználónév" styleClass="input-field-login"/>
         <PasswordField fx:id="passwordField" promptText="Jelszó"         styleClass="input-field-login"/>
 
         <Label fx:id="errorLabel" styleClass="error-label"/>
 
-        <HBox spacing="10" alignment="CENTER">
-            <Button fx:id="loginButton"
-                    text="Bejelentkezés"
-                    onAction="#handleLogin"
-                    styleClass="btn-primary"
-                    defaultButton="true"
-                    minWidth="130"/>
-            <Button fx:id="registerButton"
-                    text="Regisztráció"
-                    onAction="#handleRegister"
-                    styleClass="btn-secondary"
-                    minWidth="130"/>
-        </HBox>
+        <Button fx:id="loginButton"
+                text="Bejelentkezés"
+                onAction="#handleLogin"
+                styleClass="btn-primary"
+                defaultButton="true"
+                maxWidth="Infinity"/>
+
+        <Label text="Még nincs fiókod?" styleClass="login-hint"/>
+
+        <Button fx:id="goRegisterButton"
+                text="Regisztráció"
+                onAction="#goToRegister"
+                styleClass="btn-secondary"
+                maxWidth="Infinity"/>
 
     </VBox>
 </VBox>

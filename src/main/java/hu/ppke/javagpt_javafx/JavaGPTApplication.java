@@ -1,12 +1,12 @@
 package hu.ppke.javagpt_javafx;
 
-import client.ServerConnection;
+import hu.ppke.javagpt_javafx.client.ServerConnection;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-import server.Server;
+import hu.ppke.javagpt_javafx.server.Server;
 
 import java.io.IOException;
 
@@ -14,7 +14,7 @@ import java.io.IOException;
  * A JavaFX alkalmazás belépési pontja.
  * FXML-alapú nézeteket tölt be és kezeli a képernyőváltásokat.
  */
-public class HelloApplication extends Application {
+public class JavaGPTApplication extends Application {
 
     private static final int SERVER_PORT  = 8081;
     private static final int WINDOW_WIDTH  = 700;
@@ -63,6 +63,19 @@ public class HelloApplication extends Application {
             primaryStage.setScene(new Scene(root, WINDOW_WIDTH, WINDOW_HEIGHT));
         } catch (IOException e) {
             throw new RuntimeException("Nem sikerült betölteni a login nézetet", e);
+        }
+    }
+
+    /** Regisztrációs képernyő megjelenítése. */
+    public void showRegister() {
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("register.fxml"));
+            Parent root = loader.load();
+            RegisterController controller = loader.getController();
+            controller.init(this);
+            primaryStage.setScene(new Scene(root, WINDOW_WIDTH, WINDOW_HEIGHT));
+        } catch (IOException e) {
+            throw new RuntimeException("Nem sikerült betölteni a regisztrációs nézetet", e);
         }
     }
 

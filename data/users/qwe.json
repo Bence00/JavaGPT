@@ -1,0 +1,24 @@
+{
+  "username": "qwe",
+  "passwordHash": "114bd151f8fb0c58642d2170da4ae7d7c57977260ac2cc8905306cab6b2acabc",
+  "chats": [
+    {
+      "id": "937a72a6-6ef5-4610-85ac-aea3cadaa308",
+      "title": "asdasd",
+      "messages": [
+        {
+          "id": "59faf641-f6c7-49d2-bf0c-a9c33e59fdbf",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T21:55:51.974843400"
+        },
+        {
+          "id": "44384bcb-d5a3-40b5-9c07-cdaa0d7bd225",
+          "role": "ASSISTANT",
+          "content": "Szia! Miben segíthetek neked?",
+          "timestamp": "2026-05-07T21:55:51.976846700"
+        }
+      ]
+    }
+  ]
+}

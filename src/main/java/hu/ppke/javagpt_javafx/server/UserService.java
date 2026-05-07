@@ -1,9 +1,9 @@
-package server;
+package hu.ppke.javagpt_javafx.server;
 
-import model.Chat;
-import model.Message;
-import model.User;
-import repository.UserRepository;
+import hu.ppke.javagpt_javafx.model.Chat;
+import hu.ppke.javagpt_javafx.model.Message;
+import hu.ppke.javagpt_javafx.model.User;
+import hu.ppke.javagpt_javafx.repository.UserRepository;
 
 import java.io.IOException;
 import java.util.List;
@@ -25,7 +25,7 @@ public class UserService {
      */
     public UserService(UserRepository repository) throws IOException {
         this.repository = repository;
-        this.users = repository.load();
+        this.users = repository.loadAll();
     }
 
     /**
@@ -46,8 +46,9 @@ public class UserService {
             throw new IllegalArgumentException("A felhasználónév már foglalt: " + username);
         }
 
-        users.add(new User(username, passwordHash));
-        repository.save(users);
+        User newUser = new User(username, passwordHash);
+        users.add(newUser);
+        repository.save(newUser);
     }
 
     /**
@@ -78,7 +79,7 @@ public class UserService {
         User user = findUser(username);
         Chat chat = new Chat(title);
         user.addChat(chat);
-        repository.save(users);
+        repository.save(user);
         return chat;
     }
 
@@ -96,7 +97,7 @@ public class UserService {
         if (!removed) {
             throw new IllegalArgumentException("Chat nem található: " + chatId);
         }
-        repository.save(users);
+        repository.save(user);
     }
 
     /**
@@ -116,7 +117,7 @@ public class UserService {
             throw new IllegalArgumentException("Chat nem található: " + chatId);
         }
         chat.addMessage(message);
-        repository.save(users);
+        repository.save(user);
     }
 
     /**

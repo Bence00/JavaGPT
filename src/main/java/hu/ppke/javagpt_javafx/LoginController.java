@@ -3,39 +3,27 @@ package hu.ppke.javagpt_javafx;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import protocol.Request;
-import protocol.Response;
+import hu.ppke.javagpt_javafx.protocol.Request;
+import hu.ppke.javagpt_javafx.protocol.Response;
 
 import java.io.IOException;
 
-/**
- * A bejelentkezési / regisztrációs képernyő controllere.
- */
 public class LoginController {
 
     @FXML private TextField usernameField;
     @FXML private PasswordField passwordField;
     @FXML private Label errorLabel;
     @FXML private Button loginButton;
-    @FXML private Button registerButton;
+    @FXML private Button goRegisterButton;
 
-    private HelloApplication app;
+    private JavaGPTApplication app;
 
-    public void init(HelloApplication app) {
+    public void init(JavaGPTApplication app) {
         this.app = app;
     }
 
     @FXML
     private void handleLogin() {
-        handleAuth(false);
-    }
-
-    @FXML
-    private void handleRegister() {
-        handleAuth(true);
-    }
-
-    private void handleAuth(boolean isRegister) {
         String username = usernameField.getText().trim();
         String password = passwordField.getText();
 
@@ -49,18 +37,11 @@ public class LoginController {
 
         new Thread(() -> {
             try {
-                if (isRegister) {
-                    Response reg = app.getConnection().send(Request.register(username, password));
-                    if (!reg.isOk()) {
-                        showError(reg.getMessage());
-                        return;
-                    }
-                }
-                Response login = app.getConnection().send(Request.login(username, password));
-                if (login.isOk()) {
+                Response response = app.getConnection().send(Request.login(username, password));
+                if (response.isOk()) {
                     Platform.runLater(() -> app.showChatList());
                 } else {
-                    showError(login.getMessage());
+                    showError(response.getMessage());
                 }
             } catch (IOException e) {
                 showError("Kapcsolódási hiba.");
@@ -70,6 +51,11 @@ public class LoginController {
         }).start();
     }
 
+    @FXML
+    private void goToRegister() {
+        app.showRegister();
+    }
+
     private void showError(String message) {
         Platform.runLater(() -> errorLabel.setText(message));
     }
@@ -77,7 +63,7 @@ public class LoginController {
     private void setButtonsDisabled(boolean disabled) {
         Platform.runLater(() -> {
             loginButton.setDisable(disabled);
-            registerButton.setDisable(disabled);
+            goRegisterButton.setDisable(disabled);
         });
     }
 }

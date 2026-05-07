@@ -1,4 +1,4 @@
-package model;
+package hu.ppke.javagpt_javafx.model;
 
 import java.util.ArrayList;
 import java.util.Collections;

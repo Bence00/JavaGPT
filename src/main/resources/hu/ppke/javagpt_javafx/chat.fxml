@@ -36,6 +36,11 @@
                     onAction="#handleSend"
                     styleClass="btn-primary"
                     defaultButton="true"/>
+            <Button fx:id="cancelButton"
+                    text="Mégse"
+                    onAction="#handleCancel"
+                    styleClass="btn-danger"
+                    visible="false"/>
         </HBox>
     </VBox>
 

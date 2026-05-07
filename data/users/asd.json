@@ -1,0 +1,312 @@
+{
+  "username": "asd",
+  "passwordHash": "688787d8ff144c502c7f5cffaafe2cc588d86079f9de88304c26b0cb99ce91c6",
+  "chats": [
+    {
+      "id": "99ad9100-8be0-41de-a0e1-7ed123eb8999",
+      "title": "asd",
+      "messages": [
+        {
+          "id": "aec585ad-f0d5-4aba-a97e-26bcc0f73cd1",
+          "role": "USER",
+          "content": "sza",
+          "timestamp": "2026-05-07T22:00:52.050270800"
+        },
+        {
+          "id": "ae255a6f-a1c1-4134-8e3f-da9cc33be246",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:00:52.051268900"
+        },
+        {
+          "id": "35ac3086-3189-432a-a911-b8fa66c39ee6",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:02:09.937020700"
+        },
+        {
+          "id": "cfea5a23-5736-41ac-b9df-20dd8c729d72",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:02:09.940024700"
+        },
+        {
+          "id": "a3c23d7a-923c-4fcc-8158-d81f2cb13396",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:02:12.616882"
+        },
+        {
+          "id": "54217fb2-506c-47d3-a133-0435775f93f4",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:02:12.617883900"
+        },
+        {
+          "id": "be3834a0-da2d-4ec8-b02a-805da2bd2b3b",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:02:57.826898800"
+        },
+        {
+          "id": "e104c9c5-4243-4e4f-8354-e827ba737c66",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:02:57.828904"
+        },
+        {
+          "id": "a9417ea8-666b-407e-9796-24d6ba9772b8",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:03:03.356157300"
+        },
+        {
+          "id": "fddbc0a8-f85d-47b8-b128-78ad8427505e",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:03:03.357157600"
+        },
+        {
+          "id": "ff2dc75c-a720-4f06-891d-3d8d35f58862",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:03:13.293900300"
+        },
+        {
+          "id": "f2384b68-504e-4418-b32a-b56820d7bec0",
+          "role": "ASSISTANT",
+          "content": "看起来您可能在测试或输入错误。如果您有任何具体问题或需要帮助，请告诉我！",
+          "timestamp": "2026-05-07T22:03:13.294903900"
+        },
+        {
+          "id": "1eb47b54-6520-4b2a-944e-6bdd840bc947",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:03:15.524298800"
+        },
+        {
+          "id": "7de75c63-87c0-42bf-948d-c523c173e021",
+          "role": "ASSISTANT",
+          "content": "看来您可能是在进行某种测试或者遇到了一些技术问题。如果您有具体的问题或需要帮助，请详细说明一下，我会尽力提供支持。如果有其他需求或疑问，请随时告诉我。",
+          "timestamp": "2026-05-07T22:03:15.525304800"
+        },
+        {
+          "id": "aaa8cfb0-3e3b-4bd7-af63-0847cb75627c",
+          "role": "USER",
+          "content": "asdasdasdasd",
+          "timestamp": "2026-05-07T22:03:19.006771200"
+        },
+        {
+          "id": "cea6247d-aaca-413a-8853-969f2defa753",
+          "role": "ASSISTANT",
+          "content": "看起来您可能在输入过程中出现了误操作。请告诉我您具体想要询问的内容或需要帮助的地方，我会尽力为您提供帮助。如果您有任何问题或者需要讨论某个话题，请直接说出，我将全力协助您。",
+          "timestamp": "2026-05-07T22:03:19.007779900"
+        },
+        {
+          "id": "3dec74e1-fd44-4955-8533-9c14460f7532",
+          "role": "USER",
+          "content": "asdasdasdasd",
+          "timestamp": "2026-05-07T22:03:26.117973500"
+        },
+        {
+          "id": "892d1656-2354-44d0-9ed7-b94af1f819fd",
+          "role": "ASSISTANT",
+          "content": "看来您可能是不小心输入了一些多余的字符。您可以尝试重新描述您的问题或需求，比如：\n\n1. 您是否有具体的问题想要询问？\n2. 您是否需要某种帮助或信息？\n3. 您想讨论某个话题吗？\n\n请提供更多信息，我会尽力为您服务！",
+          "timestamp": "2026-05-07T22:03:26.118981400"
+        },
+        {
+          "id": "83d526a9-26a3-4fd3-85b2-d312145d2a8c",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:03:41.603590500"
+        },
+        {
+          "id": "41a969ac-1b18-48d1-8a97-794caf2fe66c",
+          "role": "ASSISTANT",
+          "content": "你好！看来你使用的是匈牙利语中的“szia”，这是一个友好的问候方式。如果你有任何问题或者需要帮助，请告诉我！例如：\n\n- 你想了解什么？\n- 你需要什么样的帮助？\n\n请随时提问，我会尽力帮助你。",
+          "timestamp": "2026-05-07T22:03:41.606589100"
+        },
+        {
+          "id": "a63b9ab5-fc38-4cfe-854a-a55b78a186ab",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:04:57.523653900"
+        },
+        {
+          "id": "85e416b6-708e-4513-a2ba-445b9ae6b300",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:04:57.528517900"
+        },
+        {
+          "id": "c748c224-492c-4667-93e6-23aef191a091",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:05:39.247361400"
+        },
+        {
+          "id": "77926bbb-6c93-4ed9-9ee9-9f7e54987053",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:05:39.250358500"
+        },
+        {
+          "id": "b294038a-bbb0-4276-8cd8-22cdd5589330",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:05:39.874465700"
+        },
+        {
+          "id": "b2498576-be37-4c93-8342-01398719442a",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:05:39.875465700"
+        },
+        {
+          "id": "1e7aa967-5d17-479c-b504-e8e143b65fda",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:05:40.335519900"
+        },
+        {
+          "id": "4cb4003d-e036-4bb0-8193-6cb8cc1d7976",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:05:40.336518600"
+        },
+        {
+          "id": "1a84472d-ac65-41f2-9314-00908dc1dce6",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:05:40.504063100"
+        },
+        {
+          "id": "0964c720-7d57-4ebc-b573-90732235547c",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:05:40.506062500"
+        },
+        {
+          "id": "80d494eb-4a26-44bd-8245-0f068d06b92f",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:05:40.670087900"
+        },
+        {
+          "id": "90e3654f-9bb3-48b5-b653-6ea1a1300979",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:05:40.671087300"
+        },
+        {
+          "id": "f0609c79-1b3c-4e6a-ad39-ad59668b8a41",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:06:06.844825800"
+        },
+        {
+          "id": "cae2f351-87e3-4a49-a9dc-0f60d8fb779b",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:06:06.847826200"
+        },
+        {
+          "id": "a9e92217-309c-4a7b-bad3-395c45bf2ed4",
+          "role": "USER",
+          "content": "asd",
+          "timestamp": "2026-05-07T22:07:47.676779600"
+        },
+        {
+          "id": "0118cf40-0314-4077-a3e4-d76036d6edd0",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:07:47.679779100"
+        },
+        {
+          "id": "e96659f9-a80f-48f5-bb9d-fa1e0268d3cf",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:08:44.886917900"
+        },
+        {
+          "id": "df70985b-8cac-4a96-ab14-47d762ee2539",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:08:44.888920800"
+        },
+        {
+          "id": "97d45d6c-c10d-48d0-87e2-5a437e6e4599",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:08:46.365612600"
+        },
+        {
+          "id": "a83e76bb-044b-49ef-b14b-264f6dc7c86f",
+          "role": "ERROR",
+          "content": "Hiba.",
+          "timestamp": "2026-05-07T22:08:46.366612700"
+        },
+        {
+          "id": "c8608e0d-2f6c-46ce-a99d-5ddf6f7ccc5b",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:08:57.202851900"
+        },
+        {
+          "id": "574ef65d-f3a0-4b06-99b7-ac020c43f22f",
+          "role": "ASSISTANT",
+          "content": "Szia! Miben segíthetek?",
+          "timestamp": "2026-05-07T22:08:57.208854300"
+        },
+        {
+          "id": "b7799918-cde1-4e61-8799-9591cfa03105",
+          "role": "USER",
+          "content": "mizu",
+          "timestamp": "2026-05-07T22:09:21.577594"
+        },
+        {
+          "id": "af80ef46-b918-4647-b367-44c4f2d206aa",
+          "role": "ASSISTANT",
+          "content": "Mizú! Ez egyáltalán nem kapcsolódik a magyar nyelvre, ezért túléltem az értelemszerzést. Ha valami konkrétat szeretnél kérni vagy megírni, kérem, add meg pontosan, hogy jobban segíthetek neked!",
+          "timestamp": "2026-05-07T22:09:21.578598900"
+        },
+        {
+          "id": "37ce3fad-5443-4e08-9f6d-bd5ca722829e",
+          "role": "USER",
+          "content": "szia",
+          "timestamp": "2026-05-07T22:13:04.728371700"
+        },
+        {
+          "id": "90d7dc69-fca4-4931-97cd-e3bd6c72c892",
+          "role": "ASSISTANT",
+          "content": "Szia! Miben segíthetek?",
+          "timestamp": "2026-05-07T22:13:04.732370700"
+        },
+        {
+          "id": "79ac91af-9d5d-45ba-a215-9d9086c14849",
+          "role": "USER",
+          "content": "minden okés",
+          "timestamp": "2026-05-07T22:13:11.460200200"
+        },
+        {
+          "id": "f25ff281-d3d4-4cb7-8868-da374a24a716",
+          "role": "ASSISTANT",
+          "content": "Óké, szívesen! Ha任何时候需要帮助，随时告诉我。祝你一切顺利！",
+          "timestamp": "2026-05-07T22:13:11.463203900"
+        },
+        {
+          "id": "a5edc93a-2476-4ab3-9b6b-d0c701ee0874",
+          "role": "USER",
+          "content": "JA NEM",
+          "timestamp": "2026-05-07T22:17:41.647088800"
+        },
+        {
+          "id": "3250f6e6-2e0c-44eb-9de9-d8e9f2fa9630",
+          "role": "ASSISTANT",
+          "content": "明白了。如果你以后有任何问题或需要帮助，随时可以告诉我。祝你一切顺利！",
+          "timestamp": "2026-05-07T22:17:41.650088700"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-package protocol;
+package hu.ppke.javagpt_javafx.protocol;
 
 /**
  * A szerver által küldött választ reprezentálja.
@@ -15,6 +15,7 @@ public class Response {
     private Object data;
 
     private Response() {}
+
     //factory method pattern
     /**
      * Sikeres választ hoz létre, opcionális adattal.

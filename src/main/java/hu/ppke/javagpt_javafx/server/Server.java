@@ -1,6 +1,6 @@
-package server;
+package hu.ppke.javagpt_javafx.server;
 
-import repository.UserRepository;
+import hu.ppke.javagpt_javafx.repository.UserRepository;
 
 import java.io.IOException;
 import java.net.ServerSocket;
@@ -29,7 +29,7 @@ public class Server {
      * @throws IOException ha a port nem nyitható meg
      */
     public void start() throws IOException {
-        UserService userService = new UserService(new UserRepository("users.json"));
+        UserService userService = new UserService(new UserRepository("data/users"));
         OllamaService ollamaService = new OllamaService();
 
         try (ServerSocket serverSocket = new ServerSocket(port)) {

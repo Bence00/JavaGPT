@@ -1,4 +1,4 @@
-package util;
+package hu.ppke.javagpt_javafx.util;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;

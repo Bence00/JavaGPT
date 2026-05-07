@@ -1,4 +1,4 @@
-package model;
+package hu.ppke.javagpt_javafx.model;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -31,10 +31,8 @@ public class Message {
         this.timestamp = LocalDateTime.now();
     }
 
-    public String getId() { return id; }
     public Role getRole() { return role; }
     public String getContent() { return content; }
-    public LocalDateTime getTimestamp() { return timestamp; }
 
     @Override
     public String toString() {

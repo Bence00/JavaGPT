@@ -1,4 +1,4 @@
-package protocol;
+package hu.ppke.javagpt_javafx.protocol;
 
 /**
  * A kliens által küldött kérést reprezentálja.

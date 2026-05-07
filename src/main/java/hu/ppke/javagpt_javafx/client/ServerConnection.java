@@ -1,9 +1,9 @@
-package client;
+package hu.ppke.javagpt_javafx.client;
 
 import com.google.gson.Gson;
-import util.GsonFactory;
-import protocol.Request;
-import protocol.Response;
+import hu.ppke.javagpt_javafx.util.GsonFactory;
+import hu.ppke.javagpt_javafx.protocol.Request;
+import hu.ppke.javagpt_javafx.protocol.Response;
 
 import java.io.*;
 import java.net.Socket;
@@ -52,7 +52,7 @@ public class ServerConnection {
      * @return a szerver válasza
      * @throws IOException ha a küldés vagy fogadás sikertelen
      */
-    public Response send(Request request) throws IOException {
+    public synchronized Response send(Request request) throws IOException {
         out.println(gson.toJson(request));
         String responseLine = in.readLine();
         return gson.fromJson(responseLine, Response.class);

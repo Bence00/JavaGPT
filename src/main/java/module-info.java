@@ -11,14 +11,14 @@ module hu.ppke.javagpt_javafx {
     opens hu.ppke.javagpt_javafx to javafx.fxml;
     exports hu.ppke.javagpt_javafx;
 
-    opens model to com.google.gson;
-    opens protocol to com.google.gson;
-    opens repository to com.google.gson;
+    opens hu.ppke.javagpt_javafx.model to com.google.gson;
+    opens hu.ppke.javagpt_javafx.protocol to com.google.gson;
+    opens hu.ppke.javagpt_javafx.repository to com.google.gson;
 
-    exports model;
-    exports server;
-    exports client;
-    exports protocol;
-    exports repository;
-    exports util;
+    exports hu.ppke.javagpt_javafx.model;
+    exports hu.ppke.javagpt_javafx.server;
+    exports hu.ppke.javagpt_javafx.client;
+    exports hu.ppke.javagpt_javafx.protocol;
+    exports hu.ppke.javagpt_javafx.repository;
+    exports hu.ppke.javagpt_javafx.util;
 }

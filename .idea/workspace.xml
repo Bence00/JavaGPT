@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="abdb4792-d4db-4186-bcbe-c1bfb864bf89" name="Changes" comment="Eheti munkám: &quot;mégse&quot; gomb és annak elvárt funkciói, error üzenetek eltárolása és szebb megjelenítése">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/ChatController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/ChatListController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/Launcher.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/LoginController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/chat-list.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/chat.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/client" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/client/ServerConnection.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/login.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/model" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/model/Chat.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/model/Message.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/model/Role.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/model/User.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/protocol" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/protocol/Request.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/protocol/Response.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/repository" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/repository/UserRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/server" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/server/ClientHandler.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/server/OllamaService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/server/Server.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/server/UserService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/util" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/util/GsonFactory$LocalDateTimeAdapter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/util/GsonFactory.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/hu/ppke/javagpt_javafx/util/PasswordUtil.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/module-info.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/generated-sources" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/target/generated-sources/annotations" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/users.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/ChatController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/ChatController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/JavaGPTApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/JavaGPTApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/client/ServerConnection.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/client/ServerConnection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/model/Message.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/model/Message.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/server/Server.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/server/Server.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/server/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/hu/ppke/javagpt_javafx/server/UserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/hu/ppke/javagpt_javafx/login.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/hu/ppke/javagpt_javafx/login.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/hu/ppke/javagpt_javafx/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/hu/ppke/javagpt_javafx/styles.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="36" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3CuWtTv9b9TqYZIAnWRlY3dikUw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Launcher.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.gecbe_projekt_JavaGPT [clean,javafx:run].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\bnce2\IdeaProjects\subversion" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Launcher" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="hu.ppke.javagpt_javafx.Launcher" />
+      <module name="gecbe_projekt_JavaGPT" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="hu.ppke.javagpt_javafx.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Launcher" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration" cleanupOnStartRun="true">
+    <configuration>C:\Users\bnce2\AppData\Roaming\Subversion</configuration>
+    <supportedVersion>125</supportedVersion>
+  </component>
+  <component name="SvnFileUrlMappingImpl">
+    <option name="myMappingRoots">
+      <list>
+        <SvnCopyRootSimple>
+          <option name="myVcsRoot" value="C:\Users\bnce2\IdeaProjects\subversion" />
+          <option name="myCopyRoot" value="C:\Users\bnce2\IdeaProjects\subversion" />
+        </SvnCopyRootSimple>
+      </list>
+    </option>
+    <option name="myMoreRealMappingRoots">
+      <list>
+        <SvnCopyRootSimple>
+          <option name="myVcsRoot" value="C:\Users\bnce2\IdeaProjects\subversion" />
+          <option name="myCopyRoot" value="C:\Users\bnce2\IdeaProjects\subversion" />
+        </SvnCopyRootSimple>
+      </list>
+    </option>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="abdb4792-d4db-4186-bcbe-c1bfb864bf89" name="Changes" comment="" />
+      <created>1777236150083</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777236150083</updated>
+      <workItem from="1777236151213" duration="2660000" />
+      <workItem from="1777718943776" duration="24000" />
+      <workItem from="1777719032873" duration="17000" />
+      <workItem from="1777830437697" duration="2651000" />
+      <workItem from="1778183124505" duration="1629000" />
+    </task>
+    <task id="LOCAL-00001" summary="projekt feltöltése">
+      <option name="closed" value="true" />
+      <created>1777238292492</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777238292492</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Eheti munkám: &quot;mégse&quot; gomb és annak elvárt funkciói, error üzenetek eltárolása és szebb megjelenítése">
+      <option name="closed" value="true" />
+      <created>1777833062769</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1777833062769</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="projekt feltöltése" />
+    <MESSAGE value="Eheti munkám: &quot;mégse&quot; gomb és annak elvárt funkciói, error üzenetek eltárolása és szebb megjelenítése" />
+    <option name="LAST_COMMIT_MESSAGE" value="Eheti munkám: &quot;mégse&quot; gomb és annak elvárt funkciói, error üzenetek eltárolása és szebb megjelenítése" />
+  </component>
+</project>

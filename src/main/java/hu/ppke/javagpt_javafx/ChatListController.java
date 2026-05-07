@@ -5,8 +5,8 @@ import javafx.fxml.FXML;
 import javafx.geometry.Pos;
 import javafx.scene.control.*;
 import javafx.scene.layout.*;
-import protocol.Request;
-import protocol.Response;
+import hu.ppke.javagpt_javafx.protocol.Request;
+import hu.ppke.javagpt_javafx.protocol.Response;
 
 import java.io.IOException;
 import java.util.List;
@@ -22,9 +22,9 @@ public class ChatListController {
     @FXML private TextField titleField;
     @FXML private VBox chatListBox;
 
-    private HelloApplication app;
+    private JavaGPTApplication app;
 
-    public void init(HelloApplication app) {
+    public void init(JavaGPTApplication app) {
         this.app = app;
         loadChats();
     }

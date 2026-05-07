@@ -1,4 +1,4 @@
-package model;
+package hu.ppke.javagpt_javafx.model;
 
 /**
  * Az üzenet küldőjének szerepköre.
@@ -7,5 +7,6 @@ package model;
  */
 public enum Role {
     USER,
-    ASSISTANT
+    ASSISTANT,
+    ERROR
 }

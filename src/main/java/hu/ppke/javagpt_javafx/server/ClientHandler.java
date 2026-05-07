@@ -1,13 +1,13 @@
-package server;
+package hu.ppke.javagpt_javafx.server;
 
 import com.google.gson.Gson;
-import util.GsonFactory;
-import util.PasswordUtil;
-import model.Chat;
-import model.Message;
-import model.Role;
-import protocol.Request;
-import protocol.Response;
+import hu.ppke.javagpt_javafx.util.GsonFactory;
+import hu.ppke.javagpt_javafx.util.PasswordUtil;
+import hu.ppke.javagpt_javafx.model.Chat;
+import hu.ppke.javagpt_javafx.model.Message;
+import hu.ppke.javagpt_javafx.model.Role;
+import hu.ppke.javagpt_javafx.protocol.Request;
+import hu.ppke.javagpt_javafx.protocol.Response;
 
 import java.io.*;
 import java.net.Socket;
@@ -139,8 +139,8 @@ public class ClientHandler implements Runnable {
 
         // előzmények lekérése a mentés ELŐTT, hogy ne szerepeljen kétszer a prompt
         try {
-            List<model.Chat> chats = userService.getChats(loggedInUser);
-            model.Chat chat = chats.stream()
+            List<Chat> chats = userService.getChats(loggedInUser);
+            Chat chat = chats.stream()
                     .filter(c -> c.getId().equals(request.getChatId()))
                     .findFirst()
                     .orElseThrow();
@@ -160,6 +160,12 @@ public class ClientHandler implements Runnable {
 
             return Response.ok(aiResponse);
         } catch (Exception e) {
+            try {
+                Message userMessage = new Message(Role.USER, request.getContent());
+                userService.addMessage(loggedInUser, request.getChatId(), userMessage);
+                Message errorMessage = new Message(Role.ERROR, "Hiba.");
+                userService.addMessage(loggedInUser, request.getChatId(), errorMessage);
+            } catch (Exception ignored) {}
             return Response.error("Modell hiba: " + e.getMessage());
         }
     }

@@ -1,4 +1,4 @@
-package util;
+package hu.ppke.javagpt_javafx.util;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;

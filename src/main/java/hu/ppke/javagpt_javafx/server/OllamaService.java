@@ -1,4 +1,4 @@
-package server;
+package hu.ppke.javagpt_javafx.server;
 
 import io.github.ollama4j.OllamaAPI;
 import io.github.ollama4j.models.chat.OllamaChatMessage;
@@ -6,8 +6,8 @@ import io.github.ollama4j.models.chat.OllamaChatMessageRole;
 import io.github.ollama4j.models.chat.OllamaChatRequest;
 import io.github.ollama4j.models.chat.OllamaChatRequestBuilder;
 import io.github.ollama4j.models.chat.OllamaChatResult;
-import model.Message;
-import model.Role;
+import hu.ppke.javagpt_javafx.model.Message;
+import hu.ppke.javagpt_javafx.model.Role;
 
 import java.util.ArrayList;
 import java.util.List;
